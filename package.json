@@ -1,14 +1,14 @@
 {
   "name": "@pythas/mcp-loppis",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "main": "./dist/index.js",
   "type": "module",
   "bin": {
-    "mcp-loppis": "./dist/index.js"
+    "mcp-loppis": "dist/index.js"
   },
   "scripts": {
     "typecheck": "tsc",
-    "build": "tsup",
+    "build": "tsup && chmod +x dist/index.js",
     "dev": "tsup --watch src",
     "prepublishOnly": "npm run build",
     "lint": "eslint . && prettier --check .",
