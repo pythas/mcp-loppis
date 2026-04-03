@@ -1,7 +1,6 @@
 # mcp-loppis
 
-MCP server for searching Blocket, Sweden's largest second-hand marketplace.
-
+MCP server for searching Blocket.
 ## Tools
 
 - **`blocket_options`** — returns all valid filter values (locations, categories, sort orders)
