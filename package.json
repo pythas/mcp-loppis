@@ -4,7 +4,7 @@
   "main": "index.js",
   "type": "module",
   "bin": {
-    "blocket-mcp": "./dist/index.js"
+    "mcp-loppis": "./dist/index.js"
   },
   "scripts": {
     "typecheck": "tsc",
